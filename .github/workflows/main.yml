@@ -7,10 +7,10 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - name: Check out repository code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
 
       - name: Install mise
-        uses: jdx/mise-action@v2
+        uses: jdx/mise-action@v2.4.4
 
       - name: Set up project
         run: mise run setup
