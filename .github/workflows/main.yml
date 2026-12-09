@@ -11,6 +11,5 @@ jobs:
       - name: List files
         run: ls -la
      # v5.2.9
-      # BEGIN
       # Set the project up, run the linter and run the tests.
       # END
